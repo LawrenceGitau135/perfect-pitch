@@ -1,0 +1,2 @@
+# Introduction
+This is a software that helps you to be able to grow and understand music seemlessly. its versitility and advanced features that are easily understood even by the simplest of minds offers great user comfort and courage to navigate through the music journey.
